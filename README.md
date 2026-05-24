@@ -134,17 +134,7 @@ A,E,I,O,W,V
 
 ---
 
-## Screenshots
 
-_Add screenshots of the GUI here._
-
-Example:
-
-```markdown
-![GUI Screenshot](images/gui.png)
-```
-
----
 
 ## Author
 
